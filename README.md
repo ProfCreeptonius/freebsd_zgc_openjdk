@@ -8,7 +8,7 @@ The build dependencies are the same as the port dependencies, so make sure to fi
 
 ## AI usage disclosure
 
-AI was used for used for tests, prototypes, for double-checking my code and as a "search engine" for documentation, where manpages were ambiguous.
+AI was used for tests, prototypes, for double-checking my code and as a "search engine" for documentation, where manpages were ambiguous.
 
 All of the code in this repository is hand-written and additionally hand-verified by me. None of the AI-generated prototype or test code is part of this repository.
 
