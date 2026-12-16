@@ -1,3 +1,17 @@
+# What is this repo?
+
+This repo is a fork of `freebsd/openjdk` with implemented support for huge pages and the ZGC garbage collector. The work is in the branch zgc-jdk25u-freebsd.
+
+# Usage
+
+The build dependencies are the same as the port dependencies, so make sure to first install an openjdk from pkg. Then run `configure-jdk.sh` and `build-jdk.sh`.
+
+## AI usage disclosure
+
+AI was used for used for tests, prototypes, for double-checking my code and as a "search engine" for documentation, where manpages were ambiguous.
+
+All of the code in this repository is hand-written and additionally hand-verified by me. None of the AI-generated prototype or test code is part of this repository.
+
 # Welcome to OpenJDK 25 Updates!
 
 The JDK 25 Updates project uses two GitHub repositories.
